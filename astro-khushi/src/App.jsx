@@ -9,7 +9,7 @@ import Contact from './pages/Contact';
 import './styles.css';
 
 export default function App() {
-  return <BrowserRouter><MainLayout><Routes>
+  return <BrowserRouter basename={import.meta.env.BASE_URL}><MainLayout><Routes>
     <Route path="/" element={<Home/>}/>
     <Route path="/about" element={<About/>}/>
     <Route path="/reviews" element={<Reviews/>}/>
