@@ -1,0 +1,19 @@
+ASTRO KHUSHI SONI — COMPLETE REACT SOURCE CODE
+
+You are viewing the project source, not the built dist folder.
+
+OPEN THESE FILES FIRST:
+  src/App.jsx          Routes for all six pages
+  src/pages/Home.jsx   Homepage
+  src/components/CosmicWorld.jsx   Animated Three.js cosmic world
+  src/styles.css       Full dark theme and responsive CSS
+  package.json         React/Vite dependencies and run commands
+
+LOCAL SETUP:
+1. Open this extracted folder with VS Code.
+2. In its terminal: npm install
+3. Then: npm run dev
+4. Open the local URL printed by Vite.
+
+This is a React recreation, NOT the exact source repository of the hosted Sites website.
+The consultation/contact/feedback forms are frontend demos until linked to a backend.
